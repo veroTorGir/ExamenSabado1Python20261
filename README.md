@@ -1,7 +1,9 @@
-# Taller evaluativo #1 🤖
+# Taller evaluativo #1 🎾
+
+Envio: https://forms.gle/aKHbr3T7rbsazauG6
 
 ## Contexto
-Una empresa de servicios públicos quiere un prototipo en Python para gestionar lecturas numéricas y datos básicos de usuarios.  
+Una academia deportiva necesita un prototipo en Python para gestionar información básica de jugadores de tenis y el registro de sus partidos.  
 El objetivo del taller es practicar **listas**, **diccionarios**, **métodos de listas** y **funciones (`def`)**, junto con un flujo simple de **registro/login con intentos limitados**.
 
 ---
@@ -12,7 +14,7 @@ Al finalizar, el estudiante será capaz de:
 - Gestionar **listas** con métodos: `append`, `insert`, `remove`, `pop`, `sort`.
 - Trabajar con **lista de diccionarios** (mínimo 10 registros).
 - Implementar un **login/registro** con control de intentos e información al usuario.
-- Generar y procesar un volumen de datos (500 registros numéricos).
+- Generar y procesar datos relacionados con el desempeño de jugadores de tenis.
 
 ---
 
@@ -36,39 +38,41 @@ Implementa un sistema que permita:
   - `"Login exitoso"` y permitir continuar con el menú.
 - Si se agotan los intentos:
   - `"Cuenta bloqueada temporalmente"` y finalizar el programa.
+
 ---
 
 ### 2) Registro de N diccionarios (lista de diccionarios)
-Crear una lista llamada `usuarios_servicio` que contenga **10 diccionarios**, cada uno con esta estructura mínima:
+Crear una lista llamada `jugadores_tenis` que contenga **10 diccionarios**, cada uno con esta estructura mínima:
 
 - `id` (int)
 - `nombre` (str)
-- `documento` (str o int)
-- `estrato` (int 1 a 6)
-- `consumoEnergetico` (crear un listado nuemrico de 30 consumos al mes) en KWH
-- `estado` (str: "ACTIVO" o "SUSPENDIDO")
+- `pais` (str)
+- `edad` (int)
+- `partidosGanados` (crear un listado numérico de los partidos ganados en diferentes torneos o temporadas)
+- `estado` (str: "ACTIVO" o "LESIONADO")
 
 Debe existir un menú para:
-- Ordenar usuarios por `consumo` de menor a mayor
+- Mostrar todos los jugadores registrados
+- Ordenar jugadores por cantidad de partidos ganados de menor a mayor
 
 ---
 
 ## Funciones obligatorias
-Tu solución debe estar organizada usando funciones `def`.  
+Tu solución debe estar organizada usando funciones `def`.
 
 ---
 
 ## Menú sugerido (después del login)
-1. Gestionar usuarios del servicio (lista de diccionarios)
+1. Gestionar jugadores de tenis
 2. Salir
 
 ---
 
 ## Criterios de evaluación (guía)
-- (30%)Incluir Diseño de los modulos a programar
+- (30%) Incluir diseño de los módulos a programar
 - (30%) Implementación de las funciones
 - (10%) Unificación de todo en un menú
-- (30%) correcto uso de git y GitHub
+- (30%) Correcto uso de Git y GitHub
 
 ---
 
